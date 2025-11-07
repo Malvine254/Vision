@@ -1,0 +1,25 @@
+Caption: a silver car with a red flower (Confidence: 0.33)
+
+Tags:
+ - car (0.99)
+ - wheel (0.99)
+ - tire (0.99)
+ - vehicle (0.99)
+ - land vehicle (0.96)
+ - bumper (0.96)
+ - auto part (0.96)
+ - transport (0.96)
+ - automotive design (0.94)
+ - alloy wheel (0.92)
+ - crossover suv (0.91)
+ - sport utility vehicle (0.91)
+ - compact sport utility vehicle (0.91)
+ - rim (0.90)
+ - grille (0.86)
+ - kia motors (0.86)
+ - mini suv (0.85)
+ - luxury vehicle (0.84)
+ - suv (0.62)
+
+Objects:
+ - car (0.78)
